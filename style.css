@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at bottom, #0d1b2a 0%, #000 100%);
+  color: #fff;
+}
+
+
+#estrelas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+
+.conteudo {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  animation: aparecer 2s ease forwards;
+  opacity: 0;
+}
+
+@keyframes aparecer {
+  to {
+    opacity: 1;
+  }
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #89cff0;
+  text-shadow: 0 0 15px #00ffff, 0 0 30px #00aaff;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+
+#botao {
+  background: transparent;
+  color: #00ffff;
+  border: 2px solid #00ffff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+}
+
+#botao:hover {
+  background: #00ffff;
+  color: #000;
+  box-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff;
+  transform: scale(1.1);
+}
+
+
+body.ativo {
+  background: radial-gradient(circle at center, #020024, #090979, #000);
+}
+
+body.ativo h1, body.ativo p {
+  text-shadow: 0 0 25px #fff, 0 0 60px #0ff;
+}
